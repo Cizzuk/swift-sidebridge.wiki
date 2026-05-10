@@ -1,8 +1,8 @@
-Side Bridge Protocolは、Side SearchクライアントとSide Bridgeサーバーが通信するためのシンプルなJSON API仕様です。
+[Side Search](https://github.com/Cizzuk/Side-Search) 3.0以降では、Side Bridgeと呼ばれるエンドポイントを用意することで、任意のアシスタントをSide Searchで利用できるようになります。
 
-Side Search 3.0以降では、このプロトコルに対応した任意のエンドポイントを用意することで、任意のアシスタントをSide Searchで利用できるようになります。
+Side SearchとSide Bridgeは、Side Bridge ProtocolというシンプルなJSON API仕様に則って通信を行うことができます。
 
-このWikiでは、このプロトコルのバージョンごとの仕様を簡単にまとめています。
+このWikiでは、Side Bridge Protocolのバージョンごとの仕様を簡単にまとめています。
 
 ## バージョンごとのページ一覧
 
@@ -26,3 +26,16 @@ Side Search 3.0以降では、このプロトコルに対応した任意のエ�
 
 - Side Searchのプロトコルバージョンが、**v2.0**
 - Bridgeのプロトコルバージョンが、**v1.0**
+
+## 関連リポジトリやリンク
+
+- Side Search
+  - Side Bridgeと通信を行う主要なクライアント
+  - [Webページ](https://cizzuk.net/projects/sidesearch/)
+  - [GitHub](https://github.com/Cizzuk/Side-Search)
+- swift-sidebridge
+  - Side Bridge Protocolの仕様に則った構造体などを提供するSwift Package
+  - [GitHub](https://github.com/Cizzuk/swift-sidebridge)
+- sidebridge-yamabico
+  - Side BridgeをNode.js/TypeScriptで実装したデモプロジェクト
+  - [GitHub](https://github.com/Cizzuk/sidebridge-yamabico)
