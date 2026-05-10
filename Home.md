@@ -1,0 +1,5 @@
+Side Bridge Protocolは、Side SearchクライアントとSide Bridgeサーバーが通信するためのシンプルなJSON API仕様です。
+
+Side Search 3.0以降では、このプロトコルに対応した任意のエンドポイントを用意することで、任意のアシスタントをSide Searchで利用できるようになります。
+
+このWikiでは、このプロトコルのバージョンごとの仕様を簡単にまとめています。
